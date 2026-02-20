@@ -1,7 +1,7 @@
 ---
 name: test-extractor
 description: 将测试代码转换为结构化的自然语言描述
-tools:
+allowed-tools:
   - Read
   - Glob
   - Grep

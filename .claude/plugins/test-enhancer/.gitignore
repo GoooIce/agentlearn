@@ -1,0 +1,5 @@
+# Test Enhancer 输出目录
+.test-enhancer/
+
+# 生成的增强文件（如果选择不安装）
+enhancements/

@@ -2,11 +2,20 @@
   "name": "test-enhancer",
   "version": "0.1.0",
   "description": "通过测试驱动的方式增强 Agent 使用框架的准确率",
-  "author": "agentlearn",
+  "author": {
+    "name": "agentlearn"
+  },
+  "keywords": [
+    "testing",
+    "agent",
+    "enhancement",
+    "hooks",
+    "skills"
+  ],
   "commands": [
     {
       "name": "enhance",
-      "description": "运行测试增强流程，生成 hooks 和 skills",
+      "description": "运行测试增强流程，分析测试差异并生成 hooks/skills",
       "file": "commands/enhance.md"
     }
   ],
@@ -22,20 +31,6 @@
     {
       "name": "diff-analyzer",
       "file": "agents/diff-analyzer.md"
-    }
-  ],
-  "skills": [
-    {
-      "name": "test-description-format",
-      "file": "skills/test-description-format.md"
-    },
-    {
-      "name": "diff-analysis-guide",
-      "file": "skills/diff-analysis-guide.md"
-    },
-    {
-      "name": "enhancement-strategy",
-      "file": "skills/enhancement-strategy.md"
     }
   ]
 }

@@ -1,7 +1,7 @@
 ---
 name: test-builder
 description: 从测试描述重新实现测试代码
-tools:
+allowed-tools:
   - Read
   - Write
   - Bash

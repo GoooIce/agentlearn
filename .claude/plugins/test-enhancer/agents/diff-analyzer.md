@@ -1,7 +1,7 @@
 ---
 name: diff-analyzer
 description: 分析原始实现与 Agent 实现的差异，决定增强策略
-tools:
+allowed-tools:
   - Read
   - Write
   - Grep

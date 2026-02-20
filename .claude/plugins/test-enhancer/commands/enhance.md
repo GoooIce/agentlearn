@@ -1,6 +1,7 @@
 ---
 name: enhance
 description: 运行测试增强流程，分析测试差异并生成 hooks/skills
+argument-hint: false
 ---
 
 # /enhance 命令
