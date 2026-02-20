@@ -1,0 +1,12 @@
+# Test Enhancer 输出
+.test-enhancer/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
