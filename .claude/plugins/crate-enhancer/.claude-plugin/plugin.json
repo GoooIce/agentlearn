@@ -1,0 +1,38 @@
+{
+  "name": "crate-enhancer",
+  "version": "0.1.0",
+  "description": "通过反向工程方式增强 Agent 实现 Rust crate 的能力",
+  "author": {
+    "name": "agentlearn"
+  },
+  "keywords": [
+    "rust",
+    "crate",
+    "agent",
+    "enhancement",
+    "hooks",
+    "skills",
+    "reverse-engineering"
+  ],
+  "commands": [
+    {
+      "name": "enhance-crate",
+      "description": "运行 crate 增强流程，分析源代码差异并生成 hooks/skills",
+      "file": "commands/enhance-crate.md"
+    }
+  ],
+  "agents": [
+    {
+      "name": "code-extractor",
+      "file": "agents/code-extractor.md"
+    },
+    {
+      "name": "code-builder",
+      "file": "agents/code-builder.md"
+    },
+    {
+      "name": "diff-analyzer",
+      "file": "agents/diff-analyzer.md"
+    }
+  ]
+}

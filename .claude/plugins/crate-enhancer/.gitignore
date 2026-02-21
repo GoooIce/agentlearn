@@ -1,0 +1,5 @@
+# Crate Enhancer output
+.crate-enhancer/
+
+# Claude local settings
+*.local.md
